@@ -1,0 +1,10 @@
+C:\Users\ASUS\Documents\praktikum kpl 2 gui git\guinGit\guinGit\bin\Debug\guinGit.exe.config
+C:\Users\ASUS\Documents\praktikum kpl 2 gui git\guinGit\guinGit\bin\Debug\guinGit.exe
+C:\Users\ASUS\Documents\praktikum kpl 2 gui git\guinGit\guinGit\bin\Debug\guinGit.pdb
+C:\Users\ASUS\Documents\praktikum kpl 2 gui git\guinGit\guinGit\obj\Debug\guinGit.csproj.AssemblyReference.cache
+C:\Users\ASUS\Documents\praktikum kpl 2 gui git\guinGit\guinGit\obj\Debug\guinGit.Form1.resources
+C:\Users\ASUS\Documents\praktikum kpl 2 gui git\guinGit\guinGit\obj\Debug\guinGit.Properties.Resources.resources
+C:\Users\ASUS\Documents\praktikum kpl 2 gui git\guinGit\guinGit\obj\Debug\guinGit.csproj.GenerateResource.cache
+C:\Users\ASUS\Documents\praktikum kpl 2 gui git\guinGit\guinGit\obj\Debug\guinGit.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Documents\praktikum kpl 2 gui git\guinGit\guinGit\obj\Debug\guinGit.exe
+C:\Users\ASUS\Documents\praktikum kpl 2 gui git\guinGit\guinGit\obj\Debug\guinGit.pdb
